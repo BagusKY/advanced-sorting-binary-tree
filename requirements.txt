@@ -1,0 +1,52 @@
+# =========================================================
+# ADVANCED SORTING & BINARY TREE PROJECT
+# =========================================================
+#
+# Mata Kuliah : Struktur Data
+# Topik       :
+# - Advanced Merge Sort
+# - Linked List Merge Sort
+# - Quick Sort Optimization
+# - Expression Tree
+# - Max Heap
+# - In-Place HeapSort
+#
+# Python Version:
+# >= 3.10
+#
+# =========================================================
+# EXTERNAL DEPENDENCIES
+# =========================================================
+#
+# Project ini menggunakan Python Standard Library only.
+# Tidak memerlukan library eksternal tambahan.
+#
+# Allowed Standard Libraries:
+# - math
+# - typing
+# - collections
+#
+# =========================================================
+# INSTALLATION
+# =========================================================
+#
+# Tidak ada instalasi package tambahan.
+#
+# Jalankan langsung:
+#
+# python advanced_sorter.py
+# python expr_heap_sorter.py
+#
+# =========================================================
+# OPTIONAL DEVELOPMENT TOOLS
+# =========================================================
+#
+# Uncomment jika ingin menggunakan tools tambahan:
+#
+# pytest==8.3.2
+# black==24.4.2
+# pylint==3.2.6
+#
+# =========================================================
+# END OF FILE
+# =========================================================
